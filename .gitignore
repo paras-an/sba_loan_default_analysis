@@ -1,0 +1,14 @@
+data/*
+!data/README.md
+*.csv
+!outputs/tables/*.csv
+.env*
+*token*
+.venv/
+.git/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+*.pdf
+*.zip
+INTERVIEW_NOTES.md
