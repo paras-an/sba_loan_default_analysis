@@ -4,6 +4,10 @@ The default gap fell from 12.83 to 1.33 percentage points after comparing loans 
 
 **Team of four** | [Open interactive dashboard](https://paras-an.github.io/sba_loan_default_analysis/) | [Read the PDF](docs/SBA_Report.pdf) | [Analysis notebook](notebooks/SBA_Loan_Default_Analysis.ipynb)
 
+**Analysis and tools** · Python with pandas and Matplotlib for loan analysis and visualisation.
+
+**Interactive dashboard** · HTML for structure, CSS for layout and styling, and JavaScript for charts and filters.
+
 ![Dashboard showing annual defaults and the recession comparison](docs/preview.png)
 
 ## The question
