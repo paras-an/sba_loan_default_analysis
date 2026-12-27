@@ -2,7 +2,7 @@
 
 The default gap fell from 12.83 to 1.33 percentage points after comparing loans with a similar mix of approval years and terms.
 
-**Team of four** | [Open interactive dashboard](https://paras-an.github.io/sba_loan_default_analysis/) | [Analysis notebook](notebooks/SBA_Loan_Default_Analysis.ipynb)
+**Team of four** | [Open interactive dashboard](https://paras-an.github.io/sba_loan_default_analysis/) | [Read the PDF](docs/SBA_Report.pdf) | [Analysis notebook](notebooks/SBA_Loan_Default_Analysis.ipynb)
 
 ![Dashboard showing annual defaults and the recession comparison](docs/preview.png)
 
